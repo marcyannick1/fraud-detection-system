@@ -7,6 +7,6 @@ data/raw/*
 data/processed/*
 models/*
 mlruns/
-mlflow.db
+notebooks/mlflow.db
 !**/.gitkeep
 logs/

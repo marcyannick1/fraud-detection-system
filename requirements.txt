@@ -1,0 +1,6 @@
+fastapi[standard]
+pandas
+mlflow
+numpy
+scikit-learn
+lightgbm
